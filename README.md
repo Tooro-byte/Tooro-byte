@@ -1,52 +1,81 @@
-Hi, I'm Richard Baluku 👋
+# Hi, I'm Richard Baluku 👋
 
-Computer Science Student | Aspiring AI & Machine Learning Engineer
+### Computer Science Student | Software Developer | Aspiring AI/ML Engineer
 
-Welcome to my GitHub profile!
+I'm a Computer Science student at **University of the People**, passionate about building practical software solutions and continuously expanding my knowledge of technology.
 
-I am a Computer Science degree-seeking student at the University of the People (UoPeople), passionate about technology, problem-solving, software development, and the transformative potential of Artificial Intelligence.
+My development journey focuses on software engineering, desktop and web application development, and eventually Artificial Intelligence and Machine Learning.
 
-My long-term academic and professional goal is to become an AI and Machine Learning Engineer, contributing to the development of intelligent systems that solve real-world problems and create meaningful impact, particularly in Africa.
-
-🎓 Education
-
-- Bachelor of Science in Computer Science — University of the People.
-- Building a strong foundation in Computer Science, programming, mathematics, and problem-solving.
-- Preparing for advanced studies and research in Artificial Intelligence and Machine Learning.
-
-💻 Technical Interests
-
-- Artificial Intelligence (AI)
-- Machine Learning (ML)
-- Python Programming
-- Data Science and Data Analysis
-- Software Engineering
-- Algorithms and Data Structures
-- Deep Learning
-- Cloud Computing
-
-🚀 My Learning Journey
-
-I believe in learning by doing. I use this GitHub account to document my programming journey, academic progress, experiments, and practical projects.
-
-As I grow, I intend to develop and share well-documented projects in Python, data science, and machine learning, building a strong technical portfolio and foundation for future AI research.
-
-🎯 Long-Term Goals
-
-- Develop strong foundations in Computer Science and Mathematics.
-- Become proficient in Python and AI/ML technologies.
-- Build practical, well-documented AI and Machine Learning projects.
-- Pursue a fully funded Master's and PhD pathway in AI and Machine Learning.
-- Contribute to innovative technology solutions and AI research.
-
-🌍 My Philosophy
-
-"Great engineers are not simply people who know how to use technology; they are people who understand problems deeply and develop solutions that make a difference."
-
-I am at the beginning of an exciting journey, and I welcome opportunities to learn, collaborate, contribute to open-source projects, and connect with fellow developers, researchers, and technology enthusiasts.
-
-Thank you for visiting my profile!
+I enjoy learning by building real-world projects, exploring new technologies, and turning ideas into working applications.
 
 ---
 
-📫 Let's connect, learn, and build the future together.
+## 🎯 Current Focus
+
+- Developing desktop applications using **Python and Tkinter**.
+- Building my Java programming skills and preparing for **JavaFX development**.
+- Exploring web application development.
+- Strengthening my foundations in mathematics, programming and computer science.
+- Working towards a future specialization in **Artificial Intelligence and Machine Learning**.
+
+## 🛠️ Technologies & Tools
+
+**Languages**
+- Python
+- Java
+- JavaScript
+- TypeScript
+
+**Frameworks & Development**
+- Tkinter
+- JavaFX (learning)
+- React
+- Node.js
+- Spring Boot (learning)
+
+**Tools**
+- Git and GitHub
+- Visual Studio Code
+- IntelliJ IDEA
+
+**Areas of Interest**
+- Software Engineering
+- Desktop Application Development
+- Web Development
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+
+## 🚀 Featured Projects
+
+### MamaCare Connect V2.0
+A Python desktop application built with Tkinter to support maternal health education, mother registration, record management and antenatal appointment scheduling.
+
+**Technologies:** Python, Tkinter, JSON
+
+[View Repository](https://github.com/Tooro-byte)
+
+### Blood & Organ Donation Portal
+A project focused on supporting blood and organ donation processes through a web-based platform.
+
+[Explore my repositories](https://github.com/Tooro-byte?tab=repositories)
+
+### More Projects
+I continuously work on programming exercises, academic projects and practical software development projects as I grow my technical skills.
+
+[Browse all repositories](https://github.com/Tooro-byte?tab=repositories)
+
+## 📚 Learning Journey
+
+I'm committed to continuous learning through academic study and practical development.
+
+My long-term goal is to become an **AI/ML Engineer and researcher**, while building a strong foundation in software engineering and computer science.
+
+## 🤝 Connect With Me
+
+- **GitHub:** [@Tooro-byte](https://github.com/Tooro-byte)
+- **Portfolio:** [My Portfolio](https://tooro-byte.netlify.app/)
+
+---
+
+*Building knowledge, one project at a time.*
